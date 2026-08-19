@@ -14,4 +14,4 @@ func _on_body_entered(body: Node2D) -> void:
 		
 		return
 	
-	texto.text ="Fase concluida! Ao todo eram " + cerejas_na_fase + " cerejas."
+	texto.text ="Fase concluida! Ao todo eram " + str(cerejas_na_fase) + " cerejas."

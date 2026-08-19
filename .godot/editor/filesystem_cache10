@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1787140827
+::res://::1787144112
 ::res://artes/::1787138164
 Exemplo.png::CompressedTexture2D::2601128229707081317::1787137765::1787137765::1::::<><><>0<>0<>1e3351e5c24bcd5e56e3554029fdefa9<>res://.godot/imported/Exemplo.png-a8b334521eb17e12f67faa819e308dc6.ctex::
 ::res://artes/Ambiente/::1787138163
@@ -157,36 +157,37 @@ Victory.png::CompressedTexture2D::1296350443245595727::1787137766::1787137766::1
 ::res://artes/Personagem e Inimigos/Player/Sprites/WallGrab/::1787138164
 wall-grab1.png::CompressedTexture2D::2756649273113526568::1787137766::1787137766::1::::<><><>0<>0<>9dac12107f9565bb9c14cf9b3d150cc6<>res://.godot/imported/wall-grab1.png-ae223061eff3281d131a7b1e6e774f09.ctex::
 wall-grab2.png::CompressedTexture2D::2595403815201821105::1787137766::1787137766::1::::<><><>0<>0<>e1c3ff329d5fcd762d02b0cf63ae62fb<>res://.godot/imported/wall-grab2.png-c5b79c8f0bbb128e37a85a3212fe08c5.ctex::
-::res://Godot/::1787140808
-editor_settings-4.7.tres::EditorSettings::-1::1787140808::0::1::::<><><>0<>0<><>::
+::res://Godot/::1787143638
+editor_settings-4.7.tres::EditorSettings::-1::1787143638::0::1::::<><><>0<>0<><>::
 ::res://Godot/app_userdata/::1787137890
-::res://Godot/app_userdata/Plataforma - Avaliacao Pratica/::1787140825
+::res://Godot/app_userdata/Plataforma - Avaliacao Pratica/::1787140829
 ::res://Godot/app_userdata/Plataforma - Avaliacao Pratica/logs/::1787138201
-godot.log::TextFile::-1::1787140598::0::1::::<><><>0<>0<><>::
+godot.log::TextFile::-1::1787142737::0::1::::<><><>0<>0<><>::
 ::res://Godot/export_templates/::1787137890
 ::res://Godot/Godot/::1787137890
 ::res://Godot/Godot/feature_profiles/::1787137890
 ::res://Godot/Godot/script_templates/::1787137890
 ::res://Godot/Godot/text_editor_themes/::1787137890
-::res://resources/::1787138343
-ground_tileset.tres::TileSet::8517712374820970278::1787138343::0::1::::<><><>0<>0<><>::uid://cqsqtuggcphdq::::res://artes/Ambiente/tileset.png
-::res://scenes/::1787140800
+::res://resources/::1787141165
+ground_tileset.tres::TileSet::8517712374820970278::1787141165::0::1::::<><><>0<>0<><>::uid://cqsqtuggcphdq::::res://artes/Ambiente/tileset.png
+::res://scenes/::1787142307
 cereja.tscn::PackedScene::7756816206938088642::1787140800::0::1::::<><><>0<>0<><>::uid://blw5galla7mga::::res://scripts/cereja.gd<>uid://b1qcgdagekm4j::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-1.png<>uid://bljyffntywjd7::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-2.png<>uid://bxnwwnarg877v::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-3.png<>uid://dutlw6jvcvoxk::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-4.png<>uid://dx86xi7bef6yq::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-5.png<>uid://5tq1navml6q4::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-6.png<>uid://cr0vpgfqcbaqh::::res://artes/Coletaveis e Efeitos/Sunnyland items/Sprites/cherry/cherry-7.png
-hud.tscn::PackedScene::5068721135648212600::1787137766::0::1::::<><><>0<>0<><>::uid://budhukih1t87j::::res://scripts/hud.gd
-inimigo.tscn::PackedScene::7250670478685705270::1787139419::0::1::::<><><>0<>0<><>::uid://lj4w6ci2qbhk::::res://scripts/inimigo.gd<>uid://5hjvmlpv0xcn::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-1.png<>uid://nm0yg6jrf6x6::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-2.png<>uid://b0pdux11ar5bf::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-3.png<>uid://ox06pnw5rfit::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-4.png<>uid://xovl35wawoxc::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-5.png<>uid://c1psj3gf1lodh::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-6.png
+hud.tscn::PackedScene::5068721135648212600::1787141586::0::1::::<><><>0<>0<><>::uid://budhukih1t87j::::res://scripts/hud.gd
+inimigo.tscn::PackedScene::7250670478685705270::1787141916::0::1::::<><><>0<>0<><>::uid://lj4w6ci2qbhk::::res://scripts/inimigo.gd<>uid://5hjvmlpv0xcn::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-1.png<>uid://nm0yg6jrf6x6::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-2.png<>uid://b0pdux11ar5bf::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-3.png<>uid://ox06pnw5rfit::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-4.png<>uid://xovl35wawoxc::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-5.png<>uid://c1psj3gf1lodh::::res://artes/Personagem e Inimigos/Inimigo Original/opossum/opossum-6.png
 killzone.tscn::PackedScene::-1::1787137766::0::1::::<><><>0<>0<><>::res://scripts/killzone.gd
 level.tscn::PackedScene::3654818225453991458::1787139687::0::1::::<><><>0<>0<><>::uid://dtmbqi8pvd1m5::::res://resources/ground_tileset.tres<>uid://bslv657lkuxlb::::res://artes/Ambiente/Background/back.png<>uid://jys37nbh1cxe::::res://artes/Ambiente/Decorativos/bush.png<>uid://cwlij7dxjg5we::::res://artes/Ambiente/Decorativos/rock.png<>uid://bap4uf5b8ahgp::::res://artes/Ambiente/Decorativos/pine.png<>uid://badoejg0f4grh::::res://scenes/player.tscn<>res://scenes/placa.tscn<>uid://dirpvn4q6s02i::::res://scenes/cereja.tscn<>uid://dbkjqo4ovafrq::::res://scenes/inimigo.tscn<>res://scenes/killzone.tscn<>uid://cehldju8r0g0w::::res://scenes/hud.tscn<>res://scenes/pause_menu.tscn
 main_menu.tscn::PackedScene::-1::1787137766::0::1::::<><><>0<>0<><>::res://scripts/main_menu.gd
 pause_menu.tscn::PackedScene::-1::1787137766::0::1::::<><><>0<>0<><>::res://scripts/pause_menu.gd
-placa.tscn::PackedScene::-1::1787137766::0::1::::<><><>0<>0<><>::uid://coqd0v8funs5t::::res://scripts/placa.gd<>uid://dopf1b0186smr::::res://artes/Ambiente/Decorativos/sign.png
-player.tscn::PackedScene::2393471481152322873::1787139331::0::1::::<><><>0<>0<><>::uid://cwktvwf3qt0rv::::res://scripts/player.gd<>uid://dio773ks8cmym::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-1.png<>uid://d3ys2okmc1e3s::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-2.png<>uid://dih47o0ph4gru::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-3.png<>uid://c48q7ttk08tja::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-4.png<>uid://brbtgssq7e6s6::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-1.png<>uid://b586vgr3uvj68::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-2.png<>uid://dv4bosvltav47::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-1.png<>uid://bxyh1b8406tv::::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png<>uid://cxn0a1ny7g50q::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-2.png<>uid://ogiticsemcbg::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-3.png<>uid://cn6t3y1fbdnan::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-4.png<>uid://d1idkqlu6216w::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-5.png<>uid://ccflwesxgiodv::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-6.png
-::res://scripts/::1787140800
+placa.tscn::PackedScene::7488299918113398561::1787142307::0::1::::<><><>0<>0<><>::uid://coqd0v8funs5t::::res://scripts/placa.gd<>uid://dopf1b0186smr::::res://artes/Ambiente/Decorativos/sign.png
+player.tscn::PackedScene::2393471481152322873::1787141381::0::1::::<><><>0<>0<><>::uid://cwktvwf3qt0rv::::res://scripts/player.gd<>uid://bc8bdg46m1knm::::res://artes/Personagem e Inimigos/Player/Sprites/Roll/Roll1.png<>uid://dio773ks8cmym::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-1.png<>uid://cpnbhwuojhl46::::res://artes/Personagem e Inimigos/Player/Sprites/Roll/Roll2.png<>uid://d3ys2okmc1e3s::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-2.png<>uid://csgeoc36h5ia8::::res://artes/Personagem e Inimigos/Player/Sprites/Roll/Roll3.png<>uid://dih47o0ph4gru::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-3.png<>uid://jdy1uy4xh0qd::::res://artes/Personagem e Inimigos/Player/Sprites/Roll/Roll4.png<>uid://c48q7ttk08tja::::res://artes/Personagem e Inimigos/Player/Sprites/idle/player-idle-4.png<>uid://brbtgssq7e6s6::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-1.png<>uid://b586vgr3uvj68::::res://artes/Personagem e Inimigos/Player/Sprites/jump/player-jump-2.png<>uid://dv4bosvltav47::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-1.png<>uid://bxyh1b8406tv::::res://artes/Coletaveis e Efeitos/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png<>uid://cxn0a1ny7g50q::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-2.png<>uid://ogiticsemcbg::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-3.png<>uid://cn6t3y1fbdnan::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-4.png<>uid://d1idkqlu6216w::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-5.png<>uid://ccflwesxgiodv::::res://artes/Personagem e Inimigos/Player/Sprites/run/player-run-6.png
+powerup.tscn::PackedScene::8998118188008799788::1787141165::0::1::::<><><>0<>0<><>::
+::res://scripts/::1787142352
 cereja.gd::GDScript::3205746516341105692::1787139947::0::1::::<>Area2D<><>0<>0<><>::
 game_manager.gd::GDScript::3360344382532234774::1787137766::0::1::::<>Node<><>0<>0<><>::
-hud.gd::GDScript::3796851962488906725::1787137766::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.gd::GDScript::3796851962488906725::1787141913::0::1::::<>CanvasLayer<><>0<>0<><>::
 inimigo.gd::GDScript::792458391774687404::1787137766::0::1::::<>CharacterBody2D<><>0<>0<><>::
 killzone.gd::GDScript::905815648102437200::1787137766::0::1::::<>Area2D<><>0<>0<><>::
 main_menu.gd::GDScript::820924222303875107::1787137766::0::1::::<>Control<><>0<>0<><>::
 pause_menu.gd::GDScript::5807655787482568486::1787137766::0::1::::<>CanvasLayer<><>0<>0<><>::
-placa.gd::GDScript::5788743172432869087::1787140800::0::1::::<>Area2D<><>0<>0<><>::
+placa.gd::GDScript::5788743172432869087::1787142352::0::1::::<>Area2D<><>0<>0<><>::
 player.gd::GDScript::6338831994030152723::1787139299::0::1::::<>CharacterBody2D<><>0<>0<><>::

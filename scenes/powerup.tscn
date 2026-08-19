@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://d1g0xr4a5yg25"]
 
-[node name="Powerup" type="Node2D" unique_id=1383914829]
+[sub_resource type="SpriteFrames" id="SpriteFrames_r4msk"]
+
+[node name="Area2D" type="Area2D" unique_id=341364345]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=29743919]
+sprite_frames = SubResource("SpriteFrames_r4msk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1119697039]
