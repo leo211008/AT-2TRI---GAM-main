@@ -1,0 +1,7 @@
+res://scripts/placa.gd
+res://resources/ground_tileset.tres
+res://scenes/player.tscn
+res://scenes/hud.tscn
+res://scripts/hud.gd
+res://scenes/placa.tscn
+res://scenes/inimigo.tscn
