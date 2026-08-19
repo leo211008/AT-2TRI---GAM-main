@@ -15,3 +15,11 @@ SCRIPT ERROR: Invalid operands 'String' and 'int' in operator '+'.
    at: _on_body_entered (res://scripts/placa.gd:17)
    GDScript backtrace (most recent call first):
        [0] _on_body_entered (res://scripts/placa.gd:17)
+ERROR: Resource file not found: res://scenes/powerup.tscn::SpriteFrames_e0ryh (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _on_body_entered (res://scripts/placa.gd:17)
+ERROR: Resource file not found: res://scenes/powerup.tscn::RectangleShape2D_qr8b0 (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _on_body_entered (res://scripts/placa.gd:17)
